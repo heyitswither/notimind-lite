@@ -34,7 +34,7 @@ googleid = "1.2.1"
 workRuntime = "2.12.0"
 googleServices = "4.6.0"
 detekt = "1.23.8"
-ktlintGradle = "15.0.0"
+ktlintGradle = "15.0.1"
 jacoco = "0.8.12"
 bouncycastle = "1.87"
 
